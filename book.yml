@@ -1,0 +1,20 @@
+slug: al-luhuf
+source_id: 2457
+source_key: "2457-ar-al"
+title:
+  original: "اللهوف علی قتلی الطفوف : یا آهی سوزان بر مزار شهیدان"
+  en: "Al-Luhuf"
+author:
+  original: "سید رضی الدین علی بن موسی بن طاووس ابن طاووس"
+language: "ar"
+volume_count: 1
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
