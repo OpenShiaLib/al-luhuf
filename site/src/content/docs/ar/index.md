@@ -1,10 +1,12 @@
 ---
-title: "اللهوف علی قتلی الطفوف : یا آهی سوزان بر مزار شهیدان"
+title: "اللهوف على قتلى الطفوف: يا آهي سوزان بر مزار شهيدان"
 description: "Reference archive — publication is not endorsement."
 template: splash
+prev: false
+next: false
 hero:
-  title: "اللهوف علی قتلی الطفوف : یا آهی سوزان بر مزار شهیدان"
-  tagline: "13 فصلاً · 227 صفحة طباعية · 6 حاشية"
+  title: "اللهوف على قتلى الطفوف: يا آهي سوزان بر مزار شهيدان"
+  tagline: "11 فصلاً · 0 صفحة طباعية · 0 حاشية"
   actions:
     - text: تنزيل EPUB
       link: https://github.com/OpenShiaLib/al-luhuf/releases/latest/download/al-luhuf-ar.epub
@@ -14,25 +16,32 @@ hero:
       icon: download
 ---
 
-هذا النص يُنشر مجردًا كمرجعٍ للبحث، دون أي حكمٍ على محتواه. نشرُه لا يعني التأييدَ ولا التوصيةَ ولا دعوةً إلى الاعتقاد أو العمل.
+<nav class="eshia-lang-bar" aria-label="اللغات المتاحة">
+  <p class="eshia-lang-bar-title">اللغات المتاحة</p>
+  <div class="eshia-lang-pills">
+    <span class="eshia-lang-pill is-active" dir="rtl" aria-current="page">العربية</span>
+  </div>
+</nav>
 
-- [اللهوف علی قتلی الطفوف : یا آهی سوزان بر مزار شهیدان](./001-ch-001/)
-- [مشخصات کتاب](./002-ch-002/)
-- [ترجمۀ مؤلف](./003-ch-003/)
-- [نام و لقب و كنيه](./004-ch-004/)
-- [ولادت و وفات](./005-ch-005/)
-- [مدفن سيد](./006-ch-006/)
-- [نظريۀ دانشمندان شيعۀ دربارۀ سيد](./007-ch-007/)
-- [تأليفات سيد](./008-ch-008/)
-<details>
-<summary>الفهرست الكامل (13 فصلاً)</summary>
+<div class="eshia-notice-banner">
+  <p>هذا النص يُنشر مجردًا كمرجعٍ للبحث، دون أي حكمٍ على محتواه. نشرُه لا يعني التأييدَ ولا التوصيةَ ولا دعوةً إلى الاعتقاد أو العمل. <a href="./purpose/">الهدف والقواعد</a></p>
+</div>
 
-<ul>
-      <li><a href="./009-ch-009/">مقدمة المؤلف</a></li>
-      <li><a href="./010-ch-010/">المسلك الأول</a></li>
-      <li><a href="./011-ch-011/">المسلك الثاني</a></li>
-      <li><a href="./012-ch-012/">المسلك الثالث</a></li>
-      <li><a href="./013-ch-013/">تعريف مرکز</a></li>
-</ul>
-
-</details>
+<section class="eshia-toc-section">
+  <div class="eshia-toc-header">
+    <h2>فهرس المحتويات (11)</h2>
+  </div>
+  <ol class="eshia-toc-grid">
+    <li class="eshia-toc-major"><a class="eshia-toc-link" href="./001-ch-001/"><span class="eshia-toc-num">1</span><span class="eshia-toc-title">اللهوف على قتلى الطفوف: يا آهي سوزان بر مزار شهيدان</span></a></li>
+    <li><a class="eshia-toc-link" href="./002-ch-002/"><span class="eshia-toc-num">2</span><span class="eshia-toc-title">ترجمۀ مؤلف</span></a></li>
+    <li><a class="eshia-toc-link" href="./003-ch-003/"><span class="eshia-toc-num">3</span><span class="eshia-toc-title">نام و لقب و كنيه</span></a></li>
+    <li><a class="eshia-toc-link" href="./004-ch-004/"><span class="eshia-toc-num">4</span><span class="eshia-toc-title">ولادت و وفات</span></a></li>
+    <li><a class="eshia-toc-link" href="./005-ch-005/"><span class="eshia-toc-num">5</span><span class="eshia-toc-title">مدفن سيد</span></a></li>
+    <li><a class="eshia-toc-link" href="./006-ch-006/"><span class="eshia-toc-num">6</span><span class="eshia-toc-title">نظريۀ دانشمندان شيعۀ دربارۀ سيد</span></a></li>
+    <li><a class="eshia-toc-link" href="./007-ch-007/"><span class="eshia-toc-num">7</span><span class="eshia-toc-title">تأليفات سيد</span></a></li>
+    <li><a class="eshia-toc-link" href="./008-ch-008/"><span class="eshia-toc-num">8</span><span class="eshia-toc-title">مقدمة المؤلف</span></a></li>
+    <li><a class="eshia-toc-link" href="./009-ch-009/"><span class="eshia-toc-num">9</span><span class="eshia-toc-title">المسلك الأول</span></a></li>
+    <li><a class="eshia-toc-link" href="./010-ch-010/"><span class="eshia-toc-num">10</span><span class="eshia-toc-title">المسلك الثاني</span></a></li>
+    <li><a class="eshia-toc-link" href="./011-ch-011/"><span class="eshia-toc-num">11</span><span class="eshia-toc-title">المسلك الثالث</span></a></li>
+  </ol>
+</section>
